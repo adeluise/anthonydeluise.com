@@ -215,7 +215,7 @@ export const sections: Section[] = [
     title: 'What I learned',
     blocks: [
       p(
-        "The idea was moving in the direction of user behavior, but didn't have a viable way to acquire a lot of uses efficiently. Brick launched around the same thing with a position focused on tech people, not parents. They were able to figure out a model that works."
+        "The idea was moving in the direction of user behavior, but didn't have a viable way to acquire a lot of users efficiently. Brick launched around the same time with a position focused on tech people, not parents. They were able to figure out a model that works."
       ),
       p(
         "The app was built for two platforms before one was validated. We chose Expo and React Native expecting to support Android devices, but the lock needed more low level access to Apple's Screen Time APIs, so we ended up writing a lot of native iOS code anyway. Instead, I would have picked one platform and shipped faster."
