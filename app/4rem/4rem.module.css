@@ -1,0 +1,27 @@
+/* One-time page entrance: title, intro, then gallery, each rising into place.
+   The hidden state lives in the keyframe, so nothing stays invisible if the
+   animation doesn't run. Reduced motion keeps only the fade. */
+.enter {
+  animation: fade-in 600ms cubic-bezier(0.23, 1, 0.32, 1) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter {
+    animation-name: fade-in-up;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(4px);
+  }
+}
