@@ -180,7 +180,7 @@ export const sections: Section[] = [
     title: 'Problem',
     blocks: [
       p(
-        "My phone was the last thing I looked at at night and the first thing I grabbed in the morning. Most people I talked to in my peer group said they had the same problem. Apple's Screen Time limits and blocker apps don't work because you can turn them off with one tap. I wanted an off switch that could be in another room."
+        "My phone was the last thing I looked at before bed and the first thing I grabbed in the morning. Most people I talked to in my peer group said they had the same problem. Apple's Screen Time limits and blocker apps don't work because you can turn them off with one tap. I wanted an off switch that could be in another room."
       ),
     ],
   },
@@ -202,7 +202,7 @@ export const sections: Section[] = [
         'The product itself worked. People who used it for a week cut about an hour a day off their screen time. But few installs turned into lock purchases, and almost nobody wanted to pay a subscription to lock their own phone.'
       ),
       p(
-        "Before sunsetting I tried positioning two different ways: for parents who wanted to create better screen time habits for their kids, and for K-12 schools to lock students' phones. The first had the same problem with user acquisition and lack of recurring revenue. Schools had concerns about managing students' personal devices, and at the time it looked like states might just ban phones instead. Since then ",
+        "Before sunsetting I tried positioning it two different ways: for parents who wanted to create better screen time habits for their kids, and for K-12 schools to lock students' phones. The first had the same problems with user acquisition and lack of recurring revenue. Schools had concerns about managing students' personal devices, and at the time it looked like states might just ban phones instead. Since then ",
         {
           text: '43 states and DC',
           href: 'https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools',
@@ -218,7 +218,7 @@ export const sections: Section[] = [
         "The idea was moving in the direction of user behavior, but didn't have a viable way to acquire a lot of users efficiently. Brick launched around the same time with a position focused on tech people, not parents. They were able to figure out a model that works."
       ),
       p(
-        "The app was built for two platforms before one was validated. We chose Expo and React Native expecting to support Android devices, but the lock needed more low level access to Apple's Screen Time APIs, so we ended up writing a lot of native iOS code anyway. Instead, I would have picked one platform and shipped faster."
+        "The app was built for two platforms before one was validated. We chose Expo and React Native expecting to support Android devices, but the lock needed low-level access to Apple's Screen Time APIs, so we ended up writing a lot of native iOS code anyway. Instead, I would have picked one platform and shipped faster."
       ),
     ],
   },
